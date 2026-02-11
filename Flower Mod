@@ -1,0 +1,14 @@
+package minecraftbyexample.mbe10_item_simple;
+
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.Item;
+
+
+public class itemFlowers extends Item
+{
+  static private final int MAXIMUM_NUMBER_OF_FLOWERS = 6; // maximum stack size
+  public ItemSimple()
+  {
+    super(new Item.Properties().maxStackSize(MAXIMUM_NUMBER_OF_FLOWERS).group(ItemGroup.MISC)     );
+  }
+}
